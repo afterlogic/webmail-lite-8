@@ -58,7 +58,7 @@ echo TASK: "$TASK"
 
 if [ "$TASK" = "npm" ]; then
 	cd ${DIR}
-	npm install
+	npm install --include=dev
 
 	if [ -d "$DIR_VUE" ]; then
 		cd ${DIR_VUE}

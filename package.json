@@ -18,9 +18,9 @@
     "styles:cssonly": "node -e \"require('./modules/CoreWebclient/gulp-tasks/styles.js').default.cssonly()\"",
     "styles:watch": "node -e \"require('./modules/CoreWebclient/gulp-tasks/styles.js').default.watch()\""
   },
-  "dependencies": {
-    "corewebclient": "file:./modules/CoreWebclient"
-  }
+  "workspaces": [
+    "modules/CoreWebclient"
+  ]
 }
 
 

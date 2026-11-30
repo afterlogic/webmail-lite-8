@@ -19,7 +19,7 @@ During installation process you will need:
 * [Composer](https://getcomposer.org/download/)
 * [Node.js + NPM](https://nodejs.org/en/)
     
-    **Note!** npm 3.0 or later is required.
+    **Note!** npm 7.0 or later is required.
 
 1. Download and unpack the latest version of WebMail Lite into your installation root directory
 [`https://github.com/afterlogic/webmail-lite-8/archive/latest.zip`](https://github.com/afterlogic/webmail-lite-8/archive/latest.zip)
@@ -44,7 +44,7 @@ git clone https://github.com/afterlogic/webmail-lite-8.git INSTALL_FOLDER_PATH
 3. Next, you need to build static files for the current module set.
       First of all, install all npm dependencies via
       ```bash
-      npm install
+      npm install --include=dev
       ```
       then install the dependencies required for adminpanel to work 
       ```bash
