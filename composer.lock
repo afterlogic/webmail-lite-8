@@ -872,15 +872,15 @@
         },
         {
             "name": "afterlogic/aurora-module-webclient-core",
-            "version": "0.10.137",
+            "version": "0.10.138",
             "source": {
                 "type": "git",
                 "url": "https://github.com/afterlogic/aurora-module-webclient-core",
-                "reference": "tags/0.10.137"
+                "reference": "tags/0.10.138"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://github.com/afterlogic/aurora-module-webclient-core/archive/0.10.137.zip"
+                "url": "https://github.com/afterlogic/aurora-module-webclient-core/archive/0.10.138.zip"
             },
             "require": {
                 "afterlogic/aurora-framework": "~0.10.0 || dev-master",
@@ -895,7 +895,7 @@
                     "/"
                 ]
             },
-            "time": "2026-11-30T12:40:46+00:00"
+            "time": "2026-11-30T21:23:19+00:00"
         },
         {
             "name": "afterlogic/aurora-module-webclient-dropbox-auth",
