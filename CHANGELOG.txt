@@ -1,3 +1,20 @@
+[9.8.8]
+[*] Fixed IMAP command injection when listing messages.
+[*] Prevented tenant administrators from creating superadmin accounts.
+[*] Prevented tenant administrators from changing another tenant’s mail server settings.
+[*] Enforced tenant administrator permissions for mailbox access.
+[*] Revoked superadmin sessions on logout and enforced their expiration.
+[*] Preserved the original expiration time when refreshing a session token.
+[*] Fixed stored cross-site scripting in the admin log viewer.
+[*] Fixed cross-site scripting issues identified in the Aurora security assessment.
+[*] Blocked direct web access to the /dev and /modules directories.
+[*] Optimized contact autocomplete, address book lookups, and recipient processing during send.
+[*] Restored the redirect to the web client after POST login.
+[*] Restored the ability for tenant administrators to create users in their tenant.
+[*] Kept tenant administrators signed in after changing another user’s password.
+[*] Showed the affected recipient in delivery errors when the mail server provides the address.
+[*] Various improvements.
+
 [9.8.7]
 [+] Mobile: mail login form migrated to the new Vue.js UI.
 [+] Mobile: added read/unread buttons.
@@ -813,7 +830,7 @@
 [+] Per-user logging in a file (for debugging purposes, see labs.log.specified-by-user parameter in http://www.afterlogic.com/wiki/Advanced_configuration_via_config.php_file_(WebMail_Pro_6_PHP) )
 [*] Auto-checkmail no longer interferes with other operations
 [*] Faster prefetch of e-mails
-[+] Search in e-mails includes СС
+[+] Search in e-mails includes CC
 
 [+] Cancel search
 [*] IMAP quota indicator is more accurate
