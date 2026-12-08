@@ -13,6 +13,7 @@
 [*] Restored the ability for tenant administrators to create users in their tenant.
 [*] Kept tenant administrators signed in after changing another user’s password.
 [*] Showed the affected recipient in delivery errors when the mail server provides the address.
+[*] Raised the minimum required PHP version to 8.2.
 [*] Various improvements.
 
 [9.8.7]
